@@ -1,0 +1,283 @@
+{
+  "winners": [
+    "overlap"
+  ],
+  "strategies": {
+    "fixed": {
+      "strategy": "fixed",
+      "chunk_size": 200,
+      "top_k": 3,
+      "n_chunks": 36,
+      "recall_at_1": 0.8,
+      "recall_at_3": 1.0,
+      "mean_rank": 1.2,
+      "mean_tokens_per_chunk": 27.166666666666668,
+      "per_question": [
+        {
+          "question": "What is the late fee per book per day at Brindlewick Town Library?",
+          "gold_doc": "library",
+          "answer": "forty pence per book per day",
+          "rank": 1,
+          "top_chunk": "r cleaning and repairs. A standard loan lasts three weeks and can be renewed once online. If a book is returned after its due date, the library charges a late fee of forty pence per book per day after",
+          "top_doc": "library"
+        },
+        {
+          "question": "What times does the Route 7 bus leave Market Square on Saturdays?",
+          "gold_doc": "bus-route-7",
+          "answer": "07:40, 09:15 and 17:05",
+          "rank": 2,
+          "top_chunk": "Route 7 is the bus that connects Brindlewick Market Square with the railway station and the hospital. On weekdays the Route 7 bus leaves Market Square every thirty minutes from six in the morning. On",
+          "top_doc": "bus-route-7"
+        },
+        {
+          "question": "How much does a loaf of sourdough cost at the Marrowfield Bakery?",
+          "gold_doc": "bakery",
+          "answer": "three pounds twenty",
+          "rank": 1,
+          "top_chunk": "The Marrowfield Bakery has baked bread on Mill Lane since nineteen eighty four. A loaf of sourdough costs three pounds twenty at the Marrowfield Bakery, and a rye loaf costs two pounds eighty. The bak",
+          "top_doc": "bakery"
+        },
+        {
+          "question": "How many supporters does the Wrenfield Ground hold?",
+          "gold_doc": "kestrel-fc",
+          "answer": "four thousand two hundred supporters",
+          "rank": 1,
+          "top_chunk": "Kestrel FC plays its home games at the Wrenfield Ground on the edge of town. The Wrenfield Ground holds four thousand two hundred supporters, including eight hundred seats in the main stand and standi",
+          "top_doc": "kestrel-fc"
+        },
+        {
+          "question": "When do guided tours run at the Old Mill Museum on Saturdays?",
+          "gold_doc": "museum",
+          "answer": "eleven in the morning and three in the afternoon",
+          "rank": 2,
+          "top_chunk": "The Old Mill Museum tells the story of Brindlewick's woollen trade across three floors. Entry to the Old Mill Museum costs eight pounds for adults and is free for children under twelve. Guided tours o",
+          "top_doc": "museum"
+        },
+        {
+          "question": "When does lane swimming run at Brindlewick Swimming Pool on weekdays?",
+          "gold_doc": "pool",
+          "answer": "six thirty to eight in the morning",
+          "rank": 1,
+          "top_chunk": "Brindlewick Swimming Pool has a twenty five metre main pool and a small teaching pool. Lane swimming at Brindlewick Swimming Pool runs from six thirty to eight in the morning on weekdays, with two lan",
+          "top_doc": "pool"
+        },
+        {
+          "question": "How much does a full allotment plot cost per year at Marrowfield Allotments?",
+          "gold_doc": "allotments",
+          "answer": "forty five pounds per year",
+          "rank": 1,
+          "top_chunk": "Marrowfield Allotments has ninety plots rented by local residents for growing vegetables. A full allotment plot costs forty five pounds per year and a half plot costs twenty five pounds per year, with",
+          "top_doc": "allotments"
+        },
+        {
+          "question": "How much is a yearly subscription to the Brindlewick Gazette?",
+          "gold_doc": "gazette",
+          "answer": "fifty two pounds",
+          "rank": 1,
+          "top_chunk": "The Brindlewick Gazette is the town's weekly newspaper, printed every Thursday since nineteen twenty one. A yearly subscription to the Brindlewick Gazette costs fifty two pounds, including home delive",
+          "top_doc": "gazette"
+        },
+        {
+          "question": "How many stalls sell at Harrowgate Farmers Market?",
+          "gold_doc": "market",
+          "answer": "forty stalls",
+          "rank": 1,
+          "top_chunk": "Harrowgate Farmers Market takes over the town square every Saturday morning. More than forty stalls sell vegetables, cheese, honey, flowers and handmade soap at the market. The market opens at eight i",
+          "top_doc": "market"
+        },
+        {
+          "question": "How much do tickets cost at the Wrenfield Cinema?",
+          "gold_doc": "cinema",
+          "answer": "nine pounds fifty",
+          "rank": 1,
+          "top_chunk": "The Wrenfield Cinema shows two films a night in its single restored art deco screen. Tickets at the Wrenfield Cinema cost nine pounds fifty, with a two pound discount on Tuesday evenings. The cinema b",
+          "top_doc": "cinema"
+        }
+      ]
+    },
+    "sentence": {
+      "strategy": "sentence",
+      "chunk_size": 200,
+      "top_k": 3,
+      "n_chunks": 41,
+      "recall_at_1": 0.9,
+      "recall_at_3": 1.0,
+      "mean_rank": 1.1,
+      "mean_tokens_per_chunk": 23.414634146341463,
+      "per_question": [
+        {
+          "question": "What is the late fee per book per day at Brindlewick Town Library?",
+          "gold_doc": "library",
+          "answer": "forty pence per book per day",
+          "rank": 1,
+          "top_chunk": "If a book is returned after its due date, the library charges a late fee of forty pence per book per day after the due date, and the fee keeps adding up until the book is brought back or renewed.",
+          "top_doc": "library"
+        },
+        {
+          "question": "What times does the Route 7 bus leave Market Square on Saturdays?",
+          "gold_doc": "bus-route-7",
+          "answer": "07:40, 09:15 and 17:05",
+          "rank": 2,
+          "top_chunk": "Route 7 is the bus that connects Brindlewick Market Square with the railway station and the hospital. On weekdays the Route 7 bus leaves Market Square every thirty minutes from six in the morning.",
+          "top_doc": "bus-route-7"
+        },
+        {
+          "question": "How much does a loaf of sourdough cost at the Marrowfield Bakery?",
+          "gold_doc": "bakery",
+          "answer": "three pounds twenty",
+          "rank": 1,
+          "top_chunk": "The Marrowfield Bakery has baked bread on Mill Lane since nineteen eighty four. A loaf of sourdough costs three pounds twenty at the Marrowfield Bakery, and a rye loaf costs two pounds eighty.",
+          "top_doc": "bakery"
+        },
+        {
+          "question": "How many supporters does the Wrenfield Ground hold?",
+          "gold_doc": "kestrel-fc",
+          "answer": "four thousand two hundred supporters",
+          "rank": 1,
+          "top_chunk": "The Wrenfield Ground holds four thousand two hundred supporters, including eight hundred seats in the main stand and standing room for the rest.",
+          "top_doc": "kestrel-fc"
+        },
+        {
+          "question": "When do guided tours run at the Old Mill Museum on Saturdays?",
+          "gold_doc": "museum",
+          "answer": "eleven in the morning and three in the afternoon",
+          "rank": 1,
+          "top_chunk": "Guided tours of the Old Mill Museum run at eleven in the morning and three in the afternoon every Saturday, starting from the front desk by the entrance.",
+          "top_doc": "museum"
+        },
+        {
+          "question": "When does lane swimming run at Brindlewick Swimming Pool on weekdays?",
+          "gold_doc": "pool",
+          "answer": "six thirty to eight in the morning",
+          "rank": 1,
+          "top_chunk": "Lane swimming at Brindlewick Swimming Pool runs from six thirty to eight in the morning on weekdays, with two lanes reserved for fast swimmers.",
+          "top_doc": "pool"
+        },
+        {
+          "question": "How much does a full allotment plot cost per year at Marrowfield Allotments?",
+          "gold_doc": "allotments",
+          "answer": "forty five pounds per year",
+          "rank": 1,
+          "top_chunk": "A full allotment plot costs forty five pounds per year and a half plot costs twenty five pounds per year, with water included from April to October.",
+          "top_doc": "allotments"
+        },
+        {
+          "question": "How much is a yearly subscription to the Brindlewick Gazette?",
+          "gold_doc": "gazette",
+          "answer": "fifty two pounds",
+          "rank": 1,
+          "top_chunk": "A yearly subscription to the Brindlewick Gazette costs fifty two pounds, including home delivery every Thursday morning.",
+          "top_doc": "gazette"
+        },
+        {
+          "question": "How many stalls sell at Harrowgate Farmers Market?",
+          "gold_doc": "market",
+          "answer": "forty stalls",
+          "rank": 1,
+          "top_chunk": "Harrowgate Farmers Market takes over the town square every Saturday morning. More than forty stalls sell vegetables, cheese, honey, flowers and handmade soap at the market.",
+          "top_doc": "market"
+        },
+        {
+          "question": "How much do tickets cost at the Wrenfield Cinema?",
+          "gold_doc": "cinema",
+          "answer": "nine pounds fifty",
+          "rank": 1,
+          "top_chunk": "The Wrenfield Cinema shows two films a night in its single restored art deco screen. Tickets at the Wrenfield Cinema cost nine pounds fifty, with a two pound discount on Tuesday evenings.",
+          "top_doc": "cinema"
+        }
+      ]
+    },
+    "overlap": {
+      "strategy": "overlap",
+      "chunk_size": 200,
+      "top_k": 3,
+      "n_chunks": 49,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mean_rank": 1.0,
+      "mean_tokens_per_chunk": 33.3469387755102,
+      "per_question": [
+        {
+          "question": "What is the late fee per book per day at Brindlewick Town Library?",
+          "gold_doc": "library",
+          "answer": "forty pence per book per day",
+          "rank": 1,
+          "top_chunk": "is returned after its due date, the library charges a late fee of forty pence per book per day after the due date, and the fee keeps adding up until the book is brought back or renewed. Members who lo",
+          "top_doc": "library"
+        },
+        {
+          "question": "What times does the Route 7 bus leave Market Square on Saturdays?",
+          "gold_doc": "bus-route-7",
+          "answer": "07:40, 09:15 and 17:05",
+          "rank": 1,
+          "top_chunk": ". On weekdays the Route 7 bus leaves Market Square every thirty minutes from six in the morning. On Saturdays the Route 7 bus leaves Brindlewick Market Square at 07:40, 09:15 and 17:05, and the last b",
+          "top_doc": "bus-route-7"
+        },
+        {
+          "question": "How much does a loaf of sourdough cost at the Marrowfield Bakery?",
+          "gold_doc": "bakery",
+          "answer": "three pounds twenty",
+          "rank": 1,
+          "top_chunk": "The Marrowfield Bakery has baked bread on Mill Lane since nineteen eighty four. A loaf of sourdough costs three pounds twenty at the Marrowfield Bakery, and a rye loaf costs two pounds eighty. The bak",
+          "top_doc": "bakery"
+        },
+        {
+          "question": "How many supporters does the Wrenfield Ground hold?",
+          "gold_doc": "kestrel-fc",
+          "answer": "four thousand two hundred supporters",
+          "rank": 1,
+          "top_chunk": "Kestrel FC plays its home games at the Wrenfield Ground on the edge of town. The Wrenfield Ground holds four thousand two hundred supporters, including eight hundred seats in the main stand and standi",
+          "top_doc": "kestrel-fc"
+        },
+        {
+          "question": "When do guided tours run at the Old Mill Museum on Saturdays?",
+          "gold_doc": "museum",
+          "answer": "eleven in the morning and three in the afternoon",
+          "rank": 1,
+          "top_chunk": "Old Mill Museum costs eight pounds for adults and is free for children under twelve. Guided tours of the Old Mill Museum run at eleven in the morning and three in the afternoon every Saturday, starti",
+          "top_doc": "museum"
+        },
+        {
+          "question": "When does lane swimming run at Brindlewick Swimming Pool on weekdays?",
+          "gold_doc": "pool",
+          "answer": "six thirty to eight in the morning",
+          "rank": 1,
+          "top_chunk": "Brindlewick Swimming Pool has a twenty five metre main pool and a small teaching pool. Lane swimming at Brindlewick Swimming Pool runs from six thirty to eight in the morning on weekdays, with two lan",
+          "top_doc": "pool"
+        },
+        {
+          "question": "How much does a full allotment plot cost per year at Marrowfield Allotments?",
+          "gold_doc": "allotments",
+          "answer": "forty five pounds per year",
+          "rank": 1,
+          "top_chunk": "Marrowfield Allotments has ninety plots rented by local residents for growing vegetables. A full allotment plot costs forty five pounds per year and a half plot costs twenty five pounds per year, with",
+          "top_doc": "allotments"
+        },
+        {
+          "question": "How much is a yearly subscription to the Brindlewick Gazette?",
+          "gold_doc": "gazette",
+          "answer": "fifty two pounds",
+          "rank": 1,
+          "top_chunk": "The Brindlewick Gazette is the town's weekly newspaper, printed every Thursday since nineteen twenty one. A yearly subscription to the Brindlewick Gazette costs fifty two pounds, including home delive",
+          "top_doc": "gazette"
+        },
+        {
+          "question": "How many stalls sell at Harrowgate Farmers Market?",
+          "gold_doc": "market",
+          "answer": "forty stalls",
+          "rank": 1,
+          "top_chunk": "Harrowgate Farmers Market takes over the town square every Saturday morning. More than forty stalls sell vegetables, cheese, honey, flowers and handmade soap at the market. The market opens at eight i",
+          "top_doc": "market"
+        },
+        {
+          "question": "How much do tickets cost at the Wrenfield Cinema?",
+          "gold_doc": "cinema",
+          "answer": "nine pounds fifty",
+          "rank": 1,
+          "top_chunk": "The Wrenfield Cinema shows two films a night in its single restored art deco screen. Tickets at the Wrenfield Cinema cost nine pounds fifty, with a two pound discount on Tuesday evenings. The cinema b",
+          "top_doc": "cinema"
+        }
+      ]
+    }
+  }
+}

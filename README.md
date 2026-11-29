@@ -296,6 +296,20 @@ in an interview — not just listed.
   example files and 14 passing tests. See
   `day-33-csv-quality-check/`.
 
+- Day 34 — chunk-eval: RAG Chunking-Strategy Evaluator (Day A:
+  trending-skill): stdlib-only CLI that measures whether RAG
+  chunking actually helps retrieval, on a synthetic 12-document
+  corpus with 10 questions whose answers are exact spans. Chunks
+  three ways (fixed windows, sentence-boundary, 50% overlap) and
+  retrieves with TF-IDF, scoring recall@1/recall@3 on the verbatim
+  answer span. At 200 chars, overlap wins (recall@1 1.00) over
+  sentence (0.90) and fixed (0.80); at 150 chars the ranking flips
+  and sentence wins — chunk size and strategy interact. Trend:
+  AI evals in ≥37% of AI Engineer postings, RAG in 45%
+  (InterviewStack, Nov 2026). 18 passing tests, including an
+  answer-span uniqueness invariant. See
+  `day-34-chunk-eval/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally
