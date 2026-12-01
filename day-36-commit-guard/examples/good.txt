@@ -1,0 +1,6 @@
+fix(auth): reject expired tokens on login
+
+Tokens were accepted for up to an hour past expiry because the
+expiry check compared against the wrong clock.
+
+Fixes #142

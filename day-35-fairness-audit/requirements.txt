@@ -1,0 +1,3 @@
+# Only numpy is needed. (numpy 1.26.4 is already installed system-wide
+# in this environment; on a fresh machine: pip install numpy)
+numpy>=1.24

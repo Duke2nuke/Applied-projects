@@ -1,0 +1,2 @@
+Fixed stuff.
+Body starts right away with no blank line after the subject and this body line is far too long to fit in seventy-two columns.

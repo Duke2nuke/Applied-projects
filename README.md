@@ -310,6 +310,32 @@ in an interview — not just listed.
   answer-span uniqueness invariant. See
   `day-34-chunk-eval/`.
 
+- Day 35 — fairness-audit: Bias Audit for a Binary Classifier (Day B:
+  AI/ML Python): numpy-only logistic regression (from scratch) trained
+  on synthetic hiring data where historical labels rejected 35% of
+  qualified group-0 applicants, audited against true qualification on
+  1,000 held-out applicants with demographic parity difference,
+  disparate impact ratio and equal opportunity difference. The model
+  using the `network_score` proxy fails the four-fifths rule (DI 0.495,
+  group 1 selected 0.303 vs group 0 0.150); dropping the proxy passes
+  (DI 0.906) at the same accuracy (0.689 vs 0.690), and per-group
+  threshold adjustment is barely needed. 16 passing tests. See
+  `day-35-fairness-audit/`.
+
+- Day 36 — commit-guard: Conventional Commits Message Linter (Day C:
+  community / open-source): stdlib-only CLI that lints commit messages
+  against Conventional Commits plus the house rules reviewers actually
+  enforce — type/scope/breaking-marker format, subject length,
+  lowercase imperative description, blank line before the body, body
+  wrapping, `BREAKING CHANGE:` / `Fixes #123` footers — each finding
+  with a code, severity and concrete suggestion, plus `--fix`
+  (prints the corrected subject), `--fix --in-place` (rewrites the
+  message file, for `commit-msg` hooks), `--range N` (lint recent git
+  history), `--json` and `--allow-type`. On a five-commit scratch repo
+  it passes 2, fails 2 (a WIP and a non-conventional message) and
+  skips the merge. MIT-licensed, with example messages and 46 passing
+  tests. See `day-36-commit-guard/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally

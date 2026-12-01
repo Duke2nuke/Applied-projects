@@ -1,0 +1,9 @@
+FAIL: Fixed stuff.
+  [E02] ERROR: Subject is not 'type[(scope)][!]: description'. (suggestion: e.g. 'fix(auth): reject expired tokens')
+  [E06] ERROR: Missing blank line between subject and body. (suggestion: Put an empty line after the subject.)
+  [W06] WARN : Body line 3 is 125 chars (max 72). (suggestion: Wrap the body at 72 columns.)
+
+0 passed, 1 failed, 0 skipped (1 checked)
+PASS: fix(auth): reject expired tokens on login
+
+1 passed, 0 failed, 0 skipped (1 checked)

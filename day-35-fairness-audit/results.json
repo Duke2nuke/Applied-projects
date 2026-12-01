@@ -1,0 +1,69 @@
+{
+  "n_train": 3000,
+  "n_test": 1000,
+  "seed": 42,
+  "train_positive_rate_group0": 0.2767379679144385,
+  "train_positive_rate_group1": 0.4175531914893617,
+  "true_positive_rate_group0": 0.41310160427807485,
+  "true_positive_rate_group1": 0.4175531914893617,
+  "target_selection_rate": 0.19966666666666666,
+  "thresholds": {
+    "0": 0.5009468498248053,
+    "1": 0.5002729151149574
+  },
+  "biased": {
+    "accuracy": 0.69,
+    "selection_rate_group0": 0.1496881496881497,
+    "selection_rate_group1": 0.302504816955684,
+    "demographic_parity_difference": 0.1528166672675343,
+    "disparate_impact_ratio": 0.4948289789054121,
+    "equal_opportunity_difference": 0.23773131458783942,
+    "accuracy_group0": 0.6715176715176715,
+    "accuracy_group1": 0.7071290944123314,
+    "accuracy_gap": 0.035611422894659905,
+    "n_group0": 481,
+    "n_group1": 519,
+    "verdict": "FAIL"
+  },
+  "fair": {
+    "accuracy": 0.689,
+    "selection_rate_group0": 0.19542619542619544,
+    "selection_rate_group1": 0.21579961464354527,
+    "demographic_parity_difference": 0.020373419217349836,
+    "disparate_impact_ratio": 0.9055910305910306,
+    "equal_opportunity_difference": 0.05515501081470797,
+    "accuracy_group0": 0.6798336798336798,
+    "accuracy_group1": 0.697495183044316,
+    "accuracy_gap": 0.017661503210636198,
+    "n_group0": 481,
+    "n_group1": 519,
+    "verdict": "PASS"
+  },
+  "threshold_adjusted": {
+    "accuracy": 0.69,
+    "selection_rate_group0": 0.19334719334719336,
+    "selection_rate_group1": 0.21579961464354527,
+    "demographic_parity_difference": 0.022452421296351915,
+    "disparate_impact_ratio": 0.8959570834570836,
+    "equal_opportunity_difference": 0.05515501081470797,
+    "accuracy_group0": 0.681912681912682,
+    "accuracy_group1": 0.697495183044316,
+    "accuracy_gap": 0.015582501131634063,
+    "n_group0": 481,
+    "n_group1": 519,
+    "verdict": "PASS"
+  },
+  "biased_coefficients": {
+    "skill_score": 0.574,
+    "experience_years": 0.458,
+    "education_score": 0.33,
+    "interview_score": 0.376,
+    "network_score": 0.261
+  },
+  "fair_coefficients": {
+    "skill_score": 0.565,
+    "experience_years": 0.461,
+    "education_score": 0.32,
+    "interview_score": 0.371
+  }
+}
