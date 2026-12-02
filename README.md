@@ -336,6 +336,19 @@ in an interview — not just listed.
   skips the merge. MIT-licensed, with example messages and 46 passing
   tests. See `day-36-commit-guard/`.
 
+- Day 37 — cost-router: LLM Cost-Optimisation Simulator (Day A:
+  trending-skill): stdlib-only simulator scoring five routing strategies
+  (flagship-only, cheap-only, tier-router, confidence cascade,
+  cache-first router) on cost per completed task with a quality floor,
+  over a synthetic 1,000-task workload (seed 42, 25% repeats).
+  Cache-first routing halves the bill ($0.0086 vs $0.0175 per completed
+  task, 50.8% saving, 0.97 success); the cascade is cheapest but fails
+  the floor (0.86 success) because confident-but-wrong answers never
+  escalate. Trend: cost optimisation / AI system design (ayautomate,
+  ryzlabs cost playbook, 1 Dec trending summary). Demo prices are
+  labelled, not real vendor rates. 21 passing tests. See
+  `day-37-cost-router/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally

@@ -1,0 +1,74 @@
+{
+  "tasks": 1000,
+  "seed": 42,
+  "min_success": 0.9,
+  "baseline_cost_per_completed": 0.017453,
+  "strategies": [
+    {
+      "strategy": "flagship-only",
+      "tasks": 1000,
+      "succeeded": 980,
+      "success_rate": 0.98,
+      "total_cost": 17.103605,
+      "cost_per_completed": 0.017453,
+      "mean_latency_ms": 112.8,
+      "model_calls": 1000,
+      "cache_hits": 0,
+      "verdict": "PASS",
+      "saving_vs_flagship_pct": 0.0
+    },
+    {
+      "strategy": "cheap-only",
+      "tasks": 1000,
+      "succeeded": 808,
+      "success_rate": 0.808,
+      "total_cost": 0.513108,
+      "cost_per_completed": 0.000635,
+      "mean_latency_ms": 22.6,
+      "model_calls": 1000,
+      "cache_hits": 0,
+      "verdict": "FAIL",
+      "saving_vs_flagship_pct": 96.4
+    },
+    {
+      "strategy": "tier-router",
+      "tasks": 1000,
+      "succeeded": 948,
+      "success_rate": 0.948,
+      "total_cost": 10.213057,
+      "cost_per_completed": 0.010773,
+      "mean_latency_ms": 77.7,
+      "model_calls": 1000,
+      "cache_hits": 0,
+      "verdict": "PASS",
+      "saving_vs_flagship_pct": 38.3
+    },
+    {
+      "strategy": "cascade",
+      "tasks": 1000,
+      "succeeded": 860,
+      "success_rate": 0.86,
+      "total_cost": 3.609481,
+      "cost_per_completed": 0.004197,
+      "mean_latency_ms": 52.1,
+      "model_calls": 1251,
+      "cache_hits": 0,
+      "verdict": "FAIL",
+      "saving_vs_flagship_pct": 76.0
+    },
+    {
+      "strategy": "cache-router",
+      "tasks": 1000,
+      "succeeded": 968,
+      "success_rate": 0.968,
+      "total_cost": 8.310335,
+      "cost_per_completed": 0.008585,
+      "mean_latency_ms": 63.8,
+      "model_calls": 795,
+      "cache_hits": 205,
+      "verdict": "PASS",
+      "saving_vs_flagship_pct": 50.8
+    }
+  ],
+  "recommended": "cache-router"
+}
