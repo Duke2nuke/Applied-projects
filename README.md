@@ -348,6 +348,15 @@ in an interview — not just listed.
   ryzlabs cost playbook, 1 Dec trending summary). Demo prices are
   labelled, not real vendor rates. 21 passing tests. See
   `day-37-cost-router/`.
+- Day 38 — extractive-summarizer: TF-IDF + MMR Text Summarization
+  (Day B: AI/ML Python): extractive summarizer scoring sentences by
+  TF-IDF similarity to the document centroid, selected greedily with
+  Maximal Marginal Relevance (lambda 0.7) to avoid repetition; ROUGE-1
+  and ROUGE-L implemented from scratch. On a 3-article synthetic corpus
+  MMR ties the strong lead-3 baseline on ROUGE-1 (0.4849 vs 0.4845) and
+  trails slightly on ROUGE-L (0.3495 vs 0.3703) — the classic lead-is-hard-
+  to-beat result, reported honestly. 16 passing tests. See
+  `day-38-extractive-summarizer/`.
 
 ## Skill projects (10 Nov 2026)
 

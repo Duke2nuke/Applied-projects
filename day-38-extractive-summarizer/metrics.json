@@ -1,0 +1,58 @@
+{
+  "corpus": "data/corpus.json (3 synthetic articles, 3-sentence summaries)",
+  "n_articles": 3,
+  "per_article": [
+    {
+      "article": "solar-pumps",
+      "method": "mmr",
+      "rouge1_f1": 0.5342,
+      "rougeL_f1": 0.3425,
+      "summary": "Farmers in the village of Kherwara in Rajasthan have begun replacing diesel water pumps with solar-powered ones, and the change is already visible in their fields. A diesel pump costs a farmer about 4,000 rupees a month in fuel, while a solar pump, once installed, costs almost nothing to run. Yields have risen by about a fifth, according to the cooperative, because farmers can water their crops on schedule instead of waiting for fuel money."
+    },
+    {
+      "article": "solar-pumps",
+      "method": "lead3",
+      "rouge1_f1": 0.5517,
+      "rougeL_f1": 0.3724,
+      "summary": "Farmers in the village of Kherwara in Rajasthan have begun replacing diesel water pumps with solar-powered ones, and the change is already visible in their fields. A diesel pump costs a farmer about 4,000 rupees a month in fuel, while a solar pump, once installed, costs almost nothing to run. The state government pays 60 percent of the installation cost under its solar agriculture scheme, which has made the switch affordable for small farmers."
+    },
+    {
+      "article": "tool-library",
+      "method": "mmr",
+      "rouge1_f1": 0.4636,
+      "rougeL_f1": 0.3974,
+      "summary": "The public library in the town of Madhapur has added a tool library, where residents can borrow drills, ladders, and sewing machines the way they borrow books. The idea came from librarian Anita Desai, who noticed that many people in the town owned tools they used only once or twice a year. The library started with 80 donated tools and now holds more than 400, including a tile cutter, a pressure washer, and a popcorn machine for parties."
+    },
+    {
+      "article": "tool-library",
+      "method": "lead3",
+      "rouge1_f1": 0.3742,
+      "rougeL_f1": 0.2968,
+      "summary": "The public library in the town of Madhapur has added a tool library, where residents can borrow drills, ladders, and sewing machines the way they borrow books. The idea came from librarian Anita Desai, who noticed that many people in the town owned tools they used only once or twice a year. A household drill costs around 3,000 rupees, but most owners use it fewer than five times in its life, so sharing one drill among many households made obvious sense."
+    },
+    {
+      "article": "campus-shuttles",
+      "method": "mmr",
+      "rouge1_f1": 0.4568,
+      "rougeL_f1": 0.3086,
+      "summary": "The transport office analysed two months of class schedules and found that most students needed buses in three sharp peaks: 8:00 to 8:45 in the morning, 12:30 to 1:15 at midday, and 4:30 to 5:30 in the evening. The new timetable runs six buses during the peaks and only two between them, matching supply to demand. The college also added a simple live tracker, so students can see the next bus on their phones instead of waiting at the stop."
+    },
+    {
+      "article": "campus-shuttles",
+      "method": "lead3",
+      "rouge1_f1": 0.5276,
+      "rougeL_f1": 0.4417,
+      "summary": "A college in Coimbatore has cut shuttle waiting times from 25 minutes to under 8 minutes by rescheduling its buses around actual student timetables instead of a fixed hourly loop. The transport office analysed two months of class schedules and found that most students needed buses in three sharp peaks: 8:00 to 8:45 in the morning, 12:30 to 1:15 at midday, and 4:30 to 5:30 in the evening. Outside those peaks the buses ran almost empty, wasting fuel and driver hours."
+    }
+  ],
+  "mean": {
+    "mmr": {
+      "rouge1_f1": 0.4849,
+      "rougeL_f1": 0.3495
+    },
+    "lead3": {
+      "rouge1_f1": 0.4845,
+      "rougeL_f1": 0.3703
+    }
+  }
+}
