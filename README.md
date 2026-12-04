@@ -358,6 +358,17 @@ in an interview — not just listed.
   to-beat result, reported honestly. 16 passing tests. See
   `day-38-extractive-summarizer/`.
 
+- Day 39 — cron-explain: Cron Expressions in Plain English (Day C:
+  community / open-source): stdlib-only CLI that explains a cron
+  expression in one sentence ("At 09:00, on Monday to Friday.") and
+  lists its next run times — names, steps, ranges, lists and
+  `@daily`-style aliases, with the standard day-of-month /
+  day-of-week OR rule and a loud error for impossible schedules
+  (31 February). On `0 9 * * MON-FRI` from Fri 2026-12-04 08:00 it
+  lists Fri 09:00 then Mon-Thu; the 29 February schedule's next run
+  is 2028-02-29. MIT-licensed, with example output and 29 passing
+  tests. See `day-39-cron-explain/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally
