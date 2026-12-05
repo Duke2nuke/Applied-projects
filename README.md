@@ -369,6 +369,23 @@ in an interview — not just listed.
   is 2028-02-29. MIT-licensed, with example output and 29 passing
   tests. See `day-39-cron-explain/`.
 
+- Day 40 — agent-sandbox: Safe Execution for Agent-Generated Code (Day A:
+  trending-skill): stdlib-only CLI that runs agent-generated Python
+  under guardrails — an AST scan blocking network/subprocess/shell
+  imports and dynamic execution, an isolated temp working directory
+  with a stripped environment (no inherited secrets), `setrlimit`
+  caps on CPU/memory/file size plus a wall-clock timeout, and a JSON
+  verdict report (`ok` / `blocked` / `timeout` / `cpu-limit` /
+  `memory` / `file-limit` / `error`). Real runs: hello-world passes
+  in 0.06s, a `socket` import is blocked before execution, an infinite
+  loop is killed at the 2s timeout, a memory hog hits `MemoryError`
+  at a 128 MiB cap in 0.26s, a parent-env secret is invisible to the
+  snippet, and a file write lands only inside the sandbox temp dir.
+  Honest about its limits: a guardrail for semi-trusted code, not a
+  security boundary — truly untrusted code belongs in a microVM
+  (Firecracker/E2B) or gVisor. Linux only. 19 passing tests. See
+  `day-40-agent-sandbox/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally
