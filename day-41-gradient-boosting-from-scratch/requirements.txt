@@ -1,0 +1,2 @@
+numpy>=1.26
+scikit-learn>=1.6  # optional: only for the diabetes experiment + sklearn comparison

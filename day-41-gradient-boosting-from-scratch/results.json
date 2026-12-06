@@ -1,0 +1,100 @@
+{
+  "friedman_synthetic": {
+    "dataset": "friedman_synthetic",
+    "n_train": 1200,
+    "n_test": 300,
+    "mean_baseline": {
+      "rmse": 5.057595670738368,
+      "r2": -0.00196297672876522
+    },
+    "single_tree": {
+      "rmse": 3.1800117263792873,
+      "r2": 0.6038853509059697
+    },
+    "gradient_boosting_from_scratch": {
+      "rmse": 1.4496825113296585,
+      "r2": 0.9176792610432251,
+      "n_trees_used": 179,
+      "n_estimators_requested": 200,
+      "learning_rate": 0.1,
+      "max_depth": 3
+    },
+    "top_features": [
+      {
+        "feature": "x1",
+        "importance": 0.2
+      },
+      {
+        "feature": "x0",
+        "importance": 0.199
+      },
+      {
+        "feature": "x2",
+        "importance": 0.166
+      },
+      {
+        "feature": "x3",
+        "importance": 0.137
+      },
+      {
+        "feature": "x4",
+        "importance": 0.125
+      }
+    ],
+    "train_mse_first_tree": 22.6456,
+    "train_mse_last_tree": 0.511,
+    "sklearn_gradient_boosting": {
+      "rmse": 1.4725649964890863,
+      "r2": 0.9150599706677557
+    }
+  },
+  "diabetes": {
+    "dataset": "diabetes",
+    "n_train": 354,
+    "n_test": 88,
+    "mean_baseline": {
+      "rmse": 76.62940525532314,
+      "r2": -0.03091455631761275
+    },
+    "single_tree": {
+      "rmse": 68.7597389671393,
+      "r2": 0.16995774673261776
+    },
+    "gradient_boosting_from_scratch": {
+      "rmse": 60.736884933382335,
+      "r2": 0.35235533808996,
+      "n_trees_used": 44,
+      "n_estimators_requested": 300,
+      "learning_rate": 0.05,
+      "max_depth": 3
+    },
+    "top_features": [
+      {
+        "feature": "bmi",
+        "importance": 0.36
+      },
+      {
+        "feature": "s5",
+        "importance": 0.27
+      },
+      {
+        "feature": "bp",
+        "importance": 0.105
+      },
+      {
+        "feature": "s6",
+        "importance": 0.083
+      },
+      {
+        "feature": "s3",
+        "importance": 0.051
+      }
+    ],
+    "train_mse_first_tree": 5812.8426,
+    "train_mse_last_tree": 1941.4489,
+    "sklearn_gradient_boosting": {
+      "rmse": 62.878636537335694,
+      "r2": 0.3058745087767404
+    }
+  }
+}

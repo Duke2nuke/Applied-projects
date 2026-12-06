@@ -386,6 +386,18 @@ in an interview — not just listed.
   (Firecracker/E2B) or gVisor. Linux only. 19 passing tests. See
   `day-40-agent-sandbox/`.
 
+- Day 41 — Gradient Boosting from Scratch (Day B: AI/ML Python):
+  numpy-only CART regression tree (exact squared-error splits via
+  sorted prefix sums) plus a gradient boosting regressor on top —
+  each tree fits the residuals, with shrinkage, subsampling and
+  early stopping on a validation set. Friedman #1 synthetic:
+  RMSE 1.450, R² 0.918 (single tree 3.180 / 0.604), matching
+  scikit-learn's booster (1.473 / 0.915) and recovering exactly
+  the five true features; diabetes (real data): RMSE 60.737,
+  R² 0.352 vs sklearn 62.879 / 0.306 — the gap is early stopping
+  (44/300 trees kept), stated honestly in the README. 13 passing
+  tests. See `day-41-gradient-boosting-from-scratch/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally
