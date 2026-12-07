@@ -1,0 +1,1 @@
+# csv-diff needs no third-party packages — Python 3.9+ standard library only.

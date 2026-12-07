@@ -398,6 +398,21 @@ in an interview — not just listed.
   (44/300 trees kept), stated honestly in the README. 13 passing
   tests. See `day-41-gradient-boosting-from-scratch/`.
 
+- Day 42 — csv-diff: Diff Two CSV Files by Key Column (Day C:
+  community / open-source): stdlib-only CLI that diffs two CSV
+  exports by a key column — rows added, removed, and changed cell by
+  cell (`column: 'old' -> 'new'`), row order ignored, columns present
+  in only one file reported rather than compared, with
+  `--ignore-columns` for timestamp churn, `--case-insensitive`,
+  `--tolerance` for numeric wobble, `--json` output and CI-friendly
+  exit codes 0/1/2; duplicate or empty keys fail loudly instead of
+  guessing. On the synthetic 4-row inventory sample it finds exactly
+  the planted changes — P005 added, P004 removed, P001 stock
+  120 -> 110, P002 price 14.50 -> 15.99 — and ignoring `updated_at`
+  drops the changed count from 3 to the true 2. MIT-licensed, with
+  sample files, example output and 20 passing tests. See
+  `day-42-csv-diff/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally

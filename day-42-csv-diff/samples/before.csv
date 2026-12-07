@@ -1,0 +1,5 @@
+id,name,price,stock,updated_at
+P001,Widget A,9.99,120,2026-12-01
+P002,Widget B,14.50,80,2026-12-01
+P003,Gadget C,29.99,45,2026-12-01
+P004,Gadget D,49.00,10,2026-12-01

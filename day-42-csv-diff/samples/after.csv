@@ -1,0 +1,5 @@
+id,name,price,stock,updated_at,category
+P001,Widget A,9.99,110,2026-12-07,Widgets
+P002,Widget B,15.99,80,2026-12-07,Widgets
+P003,Gadget C,29.99,45,2026-12-07,Gadgets
+P005,Widget E,5.49,200,2026-12-07,Widgets
