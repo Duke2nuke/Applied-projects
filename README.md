@@ -413,6 +413,20 @@ in an interview — not just listed.
   sample files, example output and 20 passing tests. See
   `day-42-csv-diff/`.
 
+- Day 43 — skill-lint: Agent Skills Validator (Day A: trending-skill):
+  stdlib-only CLI that validates Agent Skills directories against the
+  agentskills.io spec — name format/length/directory match, description
+  presence and 1,024-char limit, compatibility/metadata types,
+  frontmatter structure, body length, and every relative link in the
+  body resolved against the skill directory — with file:line findings,
+  `--json` output and CI-friendly exit codes 0/1/2. On the bundled
+  examples the valid skill passes clean, the broken one fails with
+  exactly the 5 planted errors and 2 warnings, and the over-long one
+  passes with a single body-length warning. Trend: Agent Skills are
+  the breakout format of the week (stitch-skills +2,852 stars,
+  icm-architect +2,723 stars, AI Open Source Trends 2026-12-07).
+  25 passing tests. See `day-43-skill-lint/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally
