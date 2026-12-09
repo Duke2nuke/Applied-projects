@@ -1,0 +1,2 @@
+numpy>=1.26
+scikit-learn>=1.6  # only for the digits dataset loader + reference baselines in run.py; mlp.py itself is numpy-only

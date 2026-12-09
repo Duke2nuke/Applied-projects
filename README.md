@@ -427,6 +427,18 @@ in an interview — not just listed.
   icm-architect +2,723 stars, AI Open Source Trends 2026-12-07).
   25 passing tests. See `day-43-skill-lint/`.
 
+- Day 44 — MLP from Scratch (Day B: AI/ML Python):
+  multi-layer perceptron classifier implemented from scratch in numpy
+  — hand-written forward pass, softmax + cross-entropy, and
+  backpropagation, with mini-batch SGD + momentum, L2 decay, He
+  initialisation and early stopping. On sklearn's handwritten-digits
+  dataset (64 -> 32 ReLU -> 10 softmax, early stopped at epoch 21):
+  test accuracy 0.9750, essentially tied with sklearn's own
+  MLPClassifier (0.9722) and ahead of logistic regression (0.9639);
+  weakest digit 2 (0.9143), digits 3/5/6/7 perfect. 12 passing tests,
+  including a numerical gradient check to 4 decimal places. See
+  `day-44-mlp-from-scratch/`.
+
 ## Skill projects (10 Nov 2026)
 
 Built as checkable proof for internship skills — each one was run locally

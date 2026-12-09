@@ -1,0 +1,36 @@
+{
+  "dataset": "sklearn load_digits (1797 8x8 images, 10 classes)",
+  "split": "60/20/20 train/val/test, seed 42, stratified",
+  "architecture": "64 -> 32 (ReLU) -> 10 (softmax)",
+  "hyperparameters": {
+    "lr": 0.05,
+    "momentum": 0.9,
+    "l2": 0.0001,
+    "batch_size": 32,
+    "epochs_max": 100,
+    "patience": 10
+  },
+  "epochs_run": 21,
+  "train_accuracy": 1.0,
+  "test_accuracy": 0.975,
+  "final_train_loss": 0.0115,
+  "best_val_loss": 0.1373,
+  "train_seconds": 0.2,
+  "per_class_test_accuracy": {
+    "0": 0.9714,
+    "1": 0.9459,
+    "2": 0.9143,
+    "3": 1.0,
+    "4": 0.9722,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 0.9714,
+    "9": 0.9722
+  },
+  "baselines": {
+    "majority_class": 0.1028,
+    "logistic_regression": 0.9639,
+    "sklearn_mlpclassifier_32": 0.9722
+  }
+}
