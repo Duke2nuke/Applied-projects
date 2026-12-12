@@ -1,0 +1,18 @@
+Traces: 3   Spans: 12   Error spans: 1 (8.3%)
+
+Per-operation latency (ms)
+operation                      n     mean      p50      p95      max  err
+agent.run                      3   2566.7   2600.0   4200.0   4200.0    0
+llm.call                       5   1130.0   1150.0   1500.0   1500.0    0
+tool.search                    1    780.0    780.0    780.0    780.0    1
+rag.retrieve                   2    550.0    480.0    620.0    620.0    0
+tool.cache                     1    120.0    120.0    120.0    120.0    0
+
+Slowest traces (top 5)
+  trace-a: 4200.0 ms, 6 spans, 1 errors  <-- has errors
+  trace-b: 2600.0 ms, 3 spans, 0 errors
+  trace-c: 900.0 ms, 3 spans, 0 errors
+
+Integrity problems (1)
+  ! orphan span 'c-2' (tool.cache) in trace 'trace-c': parent 'c-missing' not found
+exit=1

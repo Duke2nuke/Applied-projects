@@ -438,6 +438,37 @@ in an interview — not just listed.
   weakest digit 2 (0.9143), digits 3/5/6/7 perfect. 12 passing tests,
   including a numerical gradient check to 4 decimal places. See
   `day-44-mlp-from-scratch/`.
+- Day 45 — trace-summarizer: Span-Log Summarizer for LLM Agents (Day C:
+  community / open-source): stdlib-only CLI that turns JSONL span logs
+  (OpenTelemetry-style) into a latency/error report — per-operation
+  mean/p50/p95/max, slowest traces, error rate, and integrity checks
+  (malformed lines, negative durations, duplicate span ids, orphan
+  spans, traces with no root); exit 1 as a CI gate when errors or
+  broken traces are found. On a synthetic 3-trace, 12-span agent run:
+  llm.call mean 1130 ms / p95 1500 ms, one failed tool.search (8.3%
+  error rate), one orphan span caught. 28/28 tests passing. See
+  `day-45-trace-summarizer/`.
+- Day 46 — toolcall-guard: Pre-Execution Policy Engine for Agent Tool
+  Calls (Day A: trending-skill): stdlib-only library + CLI that sits
+  between an agent's decision to call a tool and the tool running —
+  ALLOW / DENY / CONFIRM per planned call from a declarative JSON
+  policy (forbidden argument patterns, required arguments, allowed
+  value patterns, path confinement with `..` resolution, numeric caps,
+  per-run budgets, human-confirm flags). On a 16-call synthetic
+  example: 4 allowed, 10 denied (`rm -rf`, `curl | sh`, a
+  `/workspace/../etc/passwd` write, a `.env` read, a Rs 7,500 refund
+  over the Rs 5,000 cap), 2 sent for human confirmation. 29/29 tests
+  passing. See `day-46-toolcall-guard/`.
+- Day 47 — bandit-lab: Multi-Armed Bandit Lab (Day B: AI/ML Python):
+  seeded experiment bench comparing Random, Epsilon-Greedy, UCB1 and
+  Thompson Sampling on a synthetic 4-arm Bernoulli bandit (true means
+  0.1 / 0.3 / 0.5 / 0.9), scored by cumulative regret over 1,000
+  rounds x 20 trials. Thompson wins at 9.71 mean regret (98% of rounds
+  on the best arm) vs 48.18 epsilon-greedy, 132.96 UCB1 (c=2) and 450.03
+  random; the honest surprise is UCB1 — halving its exploration
+  constant to the textbook c=1 drops its regret to 51.73, so the
+  constant matters as much as the algorithm. 25/25 tests passing. See
+  `day-47-bandit-lab/`.
 
 ## Skill projects (10 Nov 2026)
 

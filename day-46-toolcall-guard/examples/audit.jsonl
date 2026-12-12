@@ -1,0 +1,16 @@
+{"call_id": "c01", "tool": "shell.exec", "decision": "ALLOW", "reason": "allowed", "detail": "", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c02", "tool": "shell.exec", "decision": "DENY", "reason": "deny_pattern", "detail": "argument 'command' matches forbidden pattern 'rm\\\\s+(-[a-z]*r[a-z]*f|-[a-z]*f[a-z]*r)'", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c03", "tool": "shell.exec", "decision": "DENY", "reason": "deny_pattern", "detail": "argument 'command' matches forbidden pattern 'curl\\\\b.*\\\\|\\\\s*(sh|bash)'", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c04", "tool": "file.write", "decision": "ALLOW", "reason": "allowed", "detail": "", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c05", "tool": "file.write", "decision": "DENY", "reason": "path_outside_allowed", "detail": "path '/workspace/../etc/passwd' is outside allowed prefixes ['/workspace']", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c06", "tool": "file.write", "decision": "DENY", "reason": "path_outside_allowed", "detail": "path '/home/user/.env' is a forbidden name ('.env')", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c07", "tool": "file.read", "decision": "DENY", "reason": "path_outside_allowed", "detail": "path '/workspace/.env' is a forbidden name ('.env')", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c08", "tool": "email.send", "decision": "ALLOW", "reason": "allowed", "detail": "", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c09", "tool": "email.send", "decision": "CONFIRM", "reason": "requires_confirmation", "detail": "argument 'to' has 5 items, over the 3 auto-approve limit", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c10", "tool": "refund.issue", "decision": "CONFIRM", "reason": "requires_confirmation", "detail": "refund.issue always requires human confirmation", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c11", "tool": "refund.issue", "decision": "DENY", "reason": "amount_over_cap", "detail": "argument 'amount' is 7500, cap is 5000", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c12", "tool": "refund.issue", "decision": "DENY", "reason": "disallowed_value", "detail": "argument 'order_id' does not match any allowed pattern", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c13", "tool": "database.drop", "decision": "DENY", "reason": "unknown_tool", "detail": "tool 'database.drop' is not in the policy", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c14", "tool": "web.fetch", "decision": "DENY", "reason": "disallowed_value", "detail": "argument 'url' does not match any allowed pattern", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c15", "tool": "web.fetch", "decision": "ALLOW", "reason": "allowed", "detail": "", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}
+{"call_id": "c16", "tool": "shell.exec", "decision": "DENY", "reason": "missing_argument", "detail": "required argument 'command' is missing or empty", "audited_at_utc": "2026-12-11T03:25:48.806406+00:00"}

@@ -1,0 +1,12 @@
+{"trace_id": "trace-a", "span_id": "a-root", "parent_span_id": null, "name": "agent.run", "service": "agent", "start_ms": 0, "end_ms": 4200, "status": "ok"}
+{"trace_id": "trace-a", "span_id": "a-1", "parent_span_id": "a-root", "name": "llm.call", "service": "agent", "start_ms": 10, "end_ms": 1410, "status": "ok", "attributes": {"model": "demo-model", "tokens": 812}}
+{"trace_id": "trace-a", "span_id": "a-2", "parent_span_id": "a-root", "name": "rag.retrieve", "service": "agent", "start_ms": 1420, "end_ms": 2040, "status": "ok", "attributes": {"top_k": 5}}
+{"trace_id": "trace-a", "span_id": "a-3", "parent_span_id": "a-root", "name": "llm.call", "service": "agent", "start_ms": 2050, "end_ms": 3200, "status": "ok"}
+{"trace_id": "trace-a", "span_id": "a-4", "parent_span_id": "a-root", "name": "tool.search", "service": "agent", "start_ms": 3210, "end_ms": 3990, "status": "error", "attributes": {"error": "timeout after 780ms"}}
+{"trace_id": "trace-a", "span_id": "a-5", "parent_span_id": "a-root", "name": "llm.call", "service": "agent", "start_ms": 3300, "end_ms": 4200, "status": "ok"}
+{"trace_id": "trace-b", "span_id": "b-root", "parent_span_id": null, "name": "agent.run", "service": "agent", "start_ms": 0, "end_ms": 2600, "status": "ok"}
+{"trace_id": "trace-b", "span_id": "b-1", "parent_span_id": "b-root", "name": "rag.retrieve", "service": "agent", "start_ms": 20, "end_ms": 500, "status": "ok"}
+{"trace_id": "trace-b", "span_id": "b-2", "parent_span_id": "b-root", "name": "llm.call", "service": "agent", "start_ms": 510, "end_ms": 2010, "status": "ok"}
+{"trace_id": "trace-c", "span_id": "c-root", "parent_span_id": null, "name": "agent.run", "service": "agent", "start_ms": 0, "end_ms": 900, "status": "ok"}
+{"trace_id": "trace-c", "span_id": "c-1", "parent_span_id": "c-root", "name": "llm.call", "service": "agent", "start_ms": 10, "end_ms": 710, "status": "ok"}
+{"trace_id": "trace-c", "span_id": "c-2", "parent_span_id": "c-missing", "name": "tool.cache", "service": "agent", "duration_ms": 120, "status": "ok"}
