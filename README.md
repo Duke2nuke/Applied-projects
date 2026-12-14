@@ -469,6 +469,27 @@ in an interview — not just listed.
   constant to the textbook c=1 drops its regret to 51.73, so the
   constant matters as much as the algorithm. 25/25 tests passing. See
   `day-47-bandit-lab/`.
+- Day 48 — nb-clean: Jupyter Notebook Output Stripper (Day C:
+  community / open-source): stdlib-only CLI that strips outputs,
+  execution counts, cell metadata and widget state from notebooks so
+  they commit cleanly to git — report-only by default, `--in-place`
+  and `--output` for writing, `--check` as a CI gate (exit 1 on dirty
+  notebooks). On the synthetic 3-cell example: 1,460 -> 666 B (54.4%
+  saved), 3 outputs removed, 1 execution count cleared, 4 metadata
+  entries and 2 widget states removed, cell source byte-identical.
+  20/20 tests passing. See `day-48-nb-clean/`.
+- Day 49 — harness-recovery: Failure-Recovery Layer for Agent Tool
+  Calls (Day A: trending-skill — harness engineering / failure
+  recovery): stdlib-only retry policy (exponential backoff, seeded
+  jitter, deadline budget), circuit breaker judged per-request with a
+  half-open probe, idempotency guard that refuses blind retries of
+  non-idempotent calls, labelled fallback, and an attempt trace. On a
+  seeded synthetic flaky service (30% failures, one 60s outage, 500
+  tasks): 46% fewer calls than naive retry (563 vs 1,034) and zero hard
+  failures (28.4% labelled fallback vs naive's 24.8% outright failures),
+  at the honest cost of slightly lower raw success (71.6% vs 75.2%) and
+  worse p95 latency (1.70s vs 0.80s). 18/18 tests passing. See
+  `day-49-harness-recovery/`.
 
 ## Skill projects (10 Nov 2026)
 

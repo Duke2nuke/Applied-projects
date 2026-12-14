@@ -1,0 +1,41 @@
+[
+  {
+    "strategy": "no-retry",
+    "tasks": 500,
+    "success_rate": 0.508,
+    "fallback_rate": 0.0,
+    "service_calls": 500,
+    "calls_per_task": 1.0,
+    "mean_latency_s": 0.2,
+    "p95_latency_s": 0.2,
+    "virtual_time_s": 249.7,
+    "breaker_rejections": 0,
+    "breaker_openings": 0
+  },
+  {
+    "strategy": "naive-retry",
+    "tasks": 500,
+    "success_rate": 0.752,
+    "fallback_rate": 0.0,
+    "service_calls": 1034,
+    "calls_per_task": 2.068,
+    "mean_latency_s": 0.414,
+    "p95_latency_s": 0.8,
+    "virtual_time_s": 249.7,
+    "breaker_rejections": 0,
+    "breaker_openings": 0
+  },
+  {
+    "strategy": "harness",
+    "tasks": 500,
+    "success_rate": 0.716,
+    "fallback_rate": 0.284,
+    "service_calls": 563,
+    "calls_per_task": 1.126,
+    "mean_latency_s": 0.482,
+    "p95_latency_s": 1.695,
+    "virtual_time_s": 249.7,
+    "breaker_rejections": 130,
+    "breaker_openings": 5
+  }
+]

@@ -1,0 +1,8 @@
+Synthetic flaky service: 30% random failures, one 60s outage at t=100, 500 tasks, seed 42 (virtual clock, reproducible)
+strategy        success  fallback   calls  calls/task   mean s   p95 s
+----------------------------------------------------------------------
+no-retry          50.8%      0.0%     500         1.0      0.2     0.2
+naive-retry       75.2%      0.0%    1034       2.068    0.414     0.8
+harness           71.6%     28.4%     563       1.126    0.482   1.695
+
+harness breaker: opened 5x, rejected 130 calls fail-fast during the outage instead of hitting the dead service.

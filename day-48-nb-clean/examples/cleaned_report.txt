@@ -1,0 +1,2 @@
+examples/messy.ipynb: 1460 -> 666 B (794 B saved, 54.4%), 3 outputs removed, 1 execution counts cleared, 4 metadata entries removed, 2 widget states removed
+1 notebook(s): 1 dirty, 0 clean, 0 error(s); 794 B total saved
