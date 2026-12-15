@@ -1,0 +1,270 @@
+{
+  "experiment": {
+    "setup": {
+      "seed": 42,
+      "n_calibration": 2000,
+      "n_test": 5000,
+      "overconfidence_factor": 2.2,
+      "logit_noise_sd": 0.5,
+      "data": "synthetic - latent Gaussian score, labels sampled from the true sigmoid risk, model logit inflated"
+    },
+    "fitted": {
+      "temperature": 2.2537586651822434,
+      "platt_a": 0.44553576430677344,
+      "platt_b": 0.09007347018838317,
+      "isotonic_blocks": 146
+    },
+    "test_metrics": {
+      "raw (uncalibrated)": {
+        "ece": 0.11378886722390189,
+        "brier": 0.19398426582513764,
+        "log_loss": 0.6183829227963705,
+        "accuracy": 0.7306,
+        "auc": 0.8101885266714784
+      },
+      "temperature scaling": {
+        "ece": 0.01626593842509742,
+        "brier": 0.1777267431434285,
+        "log_loss": 0.527536360020364,
+        "accuracy": 0.7306,
+        "auc": 0.8101885266714784
+      },
+      "platt scaling": {
+        "ece": 0.022536835659941655,
+        "brier": 0.1780572352802132,
+        "log_loss": 0.5282428027305096,
+        "accuracy": 0.7312,
+        "auc": 0.8101885266714784
+      },
+      "isotonic regression": {
+        "ece": 0.027765786608319284,
+        "brier": 0.1794410905081836,
+        "log_loss": 0.5548242555350107,
+        "accuracy": 0.7318,
+        "auc": 0.8081274837035766
+      }
+    },
+    "reliability_raw": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "count": 1239,
+        "mean_predicted": 0.031246157914262572,
+        "observed_frequency": 0.1565778853914447
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "count": 424,
+        "mean_predicted": 0.14855594886718562,
+        "observed_frequency": 0.31839622641509435
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "count": 303,
+        "mean_predicted": 0.24861999433651558,
+        "observed_frequency": 0.34983498349834985
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "count": 246,
+        "mean_predicted": 0.34988443236771083,
+        "observed_frequency": 0.4024390243902439
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "count": 262,
+        "mean_predicted": 0.45067800788150164,
+        "observed_frequency": 0.48854961832061067
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "count": 256,
+        "mean_predicted": 0.5546841291861005,
+        "observed_frequency": 0.5390625
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "count": 276,
+        "mean_predicted": 0.6482260857046415,
+        "observed_frequency": 0.5760869565217391
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "count": 327,
+        "mean_predicted": 0.7513932810667192,
+        "observed_frequency": 0.6146788990825688
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "count": 454,
+        "mean_predicted": 0.8524980532728227,
+        "observed_frequency": 0.6696035242290749
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "count": 1213,
+        "mean_predicted": 0.9690666603343285,
+        "observed_frequency": 0.8565539983511954
+      }
+    ],
+    "reliability_temperature": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "count": 336,
+        "mean_predicted": 0.06257791165906994,
+        "observed_frequency": 0.03869047619047619
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "count": 503,
+        "mean_predicted": 0.1509199411459156,
+        "observed_frequency": 0.1550695825049702
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "count": 538,
+        "mean_predicted": 0.24874377708964965,
+        "observed_frequency": 0.26765799256505574
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "count": 549,
+        "mean_predicted": 0.3502106243891662,
+        "observed_frequency": 0.3333333333333333
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "count": 548,
+        "mean_predicted": 0.45170031879799905,
+        "observed_frequency": 0.44525547445255476
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "count": 573,
+        "mean_predicted": 0.5503490970599808,
+        "observed_frequency": 0.5671902268760908
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "count": 586,
+        "mean_predicted": 0.6495539275603016,
+        "observed_frequency": 0.6313993174061433
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "count": 540,
+        "mean_predicted": 0.7489313756800096,
+        "observed_frequency": 0.7314814814814815
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "count": 495,
+        "mean_predicted": 0.8507173680258074,
+        "observed_frequency": 0.8808080808080808
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "count": 332,
+        "mean_predicted": 0.9378416441014679,
+        "observed_frequency": 0.9487951807228916
+      }
+    ]
+  },
+  "size_sweep": [
+    {
+      "n_calibration": 100,
+      "ece": {
+        "raw (uncalibrated)": 0.12312035480904766,
+        "temperature scaling": 0.012070847123806646,
+        "platt scaling": 0.014437239757764895,
+        "isotonic regression": 0.034643921568538676
+      }
+    },
+    {
+      "n_calibration": 500,
+      "ece": {
+        "raw (uncalibrated)": 0.12312035480904766,
+        "temperature scaling": 0.015307006698826633,
+        "platt scaling": 0.02977148623563845,
+        "isotonic regression": 0.044371719041763534
+      }
+    },
+    {
+      "n_calibration": 2000,
+      "ece": {
+        "raw (uncalibrated)": 0.12312035480904766,
+        "temperature scaling": 0.012180257703688484,
+        "platt scaling": 0.013854351580121457,
+        "isotonic regression": 0.026248314188505623
+      }
+    },
+    {
+      "n_calibration": 8000,
+      "ece": {
+        "raw (uncalibrated)": 0.12312035480904766,
+        "temperature scaling": 0.010976296273904838,
+        "platt scaling": 0.013861122393301754,
+        "isotonic regression": 0.018263778266321834
+      }
+    }
+  ]
+}

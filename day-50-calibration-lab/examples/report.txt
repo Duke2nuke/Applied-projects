@@ -1,0 +1,28 @@
+Calibration Lab - synthetic overconfident classifier
+seed=42  calibration n=2000  test n=5000  logit inflation x2.2  noise sd=0.5
+fitted: temperature T=2.254  Platt a=0.446 b=0.090  isotonic blocks=146
+
+method                     ECE   Brier  logloss    acc    AUC
+raw (uncalibrated)      0.1138  0.1940   0.6184  0.731  0.810
+temperature scaling     0.0163  0.1777   0.5275  0.731  0.810
+platt scaling           0.0225  0.1781   0.5282  0.731  0.810
+isotonic regression     0.0278  0.1794   0.5548  0.732  0.808
+
+Reliability (raw): predicted vs observed, test split
+  bin 0.0-0.1  n= 1239  predicted 0.031  observed 0.157
+  bin 0.1-0.2  n=  424  predicted 0.149  observed 0.318
+  bin 0.2-0.3  n=  303  predicted 0.249  observed 0.350
+  bin 0.3-0.4  n=  246  predicted 0.350  observed 0.402
+  bin 0.4-0.5  n=  262  predicted 0.451  observed 0.489
+  bin 0.5-0.6  n=  256  predicted 0.555  observed 0.539
+  bin 0.6-0.7  n=  276  predicted 0.648  observed 0.576
+  bin 0.7-0.8  n=  327  predicted 0.751  observed 0.615
+  bin 0.8-0.9  n=  454  predicted 0.852  observed 0.670
+  bin 0.9-1.0  n= 1213  predicted 0.969  observed 0.857
+
+ECE vs calibration-set size (one shared test split):
+  n_cal          raw  temperature        platt     isotonic
+    100       0.1231       0.0121       0.0144       0.0346
+    500       0.1231       0.0153       0.0298       0.0444
+   2000       0.1231       0.0122       0.0139       0.0262
+   8000       0.1231       0.0110       0.0139       0.0183

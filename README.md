@@ -490,6 +490,16 @@ in an interview — not just listed.
   at the honest cost of slightly lower raw success (71.6% vs 75.2%) and
   worse p95 latency (1.70s vs 0.80s). 18/18 tests passing. See
   `day-49-harness-recovery/`.
+- Day 50 — calibration-lab: Making a Classifier's Probabilities Honest
+  (Day B: AI/ML Python): stdlib-only comparison of temperature scaling,
+  Platt scaling and isotonic regression (PAVA), all from scratch, on a
+  synthetic overconfident classifier (logit inflated 2.2x). Raw ECE
+  0.1138 drops to 0.0163 with one-parameter temperature scaling (fitted
+  T = 2.254 vs true 2.2), beating Platt (0.0225) and isotonic (0.0278,
+  146 blocks); AUC stays 0.810 and accuracy is untouched, showing
+  calibration fixes probabilities, not ranking. Isotonic trails at
+  every calibration-set size from 100 to 8,000. 20/20 tests passing.
+  See `day-50-calibration-lab/`.
 
 ## Skill projects (10 Nov 2026)
 
