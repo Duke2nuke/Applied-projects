@@ -1,0 +1,47 @@
+{
+  "repo": "demo-repo",
+  "base": "main",
+  "stale_days": 30,
+  "branches": [
+    {
+      "name": "feature/login",
+      "bucket": "safe_to_delete",
+      "age_days": 40,
+      "author": "Demo",
+      "reasons": [
+        "fully merged into main; deleting loses no commits"
+      ],
+      "suggested_command": "git branch -d feature/login"
+    },
+    {
+      "name": "experiment/old-parser",
+      "bucket": "stale_review",
+      "age_days": 120,
+      "author": "Demo",
+      "reasons": [
+        "not merged into main and untouched for 120 days (threshold 30); check before deleting"
+      ],
+      "suggested_command": ""
+    },
+    {
+      "name": "feature/search",
+      "bucket": "active",
+      "age_days": 2,
+      "author": "Demo",
+      "reasons": [
+        "not merged, last touched 2 day(s) ago"
+      ],
+      "suggested_command": ""
+    },
+    {
+      "name": "main",
+      "bucket": "protected",
+      "age_days": 39,
+      "author": "Demo",
+      "reasons": [
+        "currently checked out"
+      ],
+      "suggested_command": ""
+    }
+  ]
+}

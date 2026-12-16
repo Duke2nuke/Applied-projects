@@ -1,0 +1,26 @@
+# Synthetic demo repo (backdated commits) created by examples/make_demo_repo.py
+$ python branch_sweeper.py /tmp/bs-demo/demo-repo
+branch-sweeper: 4 local branch(es), base=main, stale threshold=30 days
+  1 safe to delete, 1 stale to review, 1 active, 1 protected
+
+SAFE TO DELETE (merged, no commits lost)
+  feature/login  (40d old, last author: Demo)
+      - fully merged into main; deleting loses no commits
+      $ git branch -d feature/login
+
+STALE, REVIEW FIRST (not merged)
+  experiment/old-parser  (120d old, last author: Demo)
+      - not merged into main and untouched for 120 days (threshold 30); check before deleting
+
+ACTIVE (leave alone)
+  feature/search  (2d old, last author: Demo)
+      - not merged, last touched 2 day(s) ago
+
+PROTECTED (never suggested)
+  main  (39d old, last author: Demo)
+      - currently checked out
+
+Re-run with --delete-merged --yes to delete the safe list, or run the commands above yourself.
+
+$ python branch_sweeper.py /tmp/bs-demo/demo-repo --check; echo exit=$?
+exit=1

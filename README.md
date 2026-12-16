@@ -500,6 +500,15 @@ in an interview — not just listed.
   calibration fixes probabilities, not ranking. Isotonic trails at
   every calibration-set size from 100 to 8,000. 20/20 tests passing.
   See `day-50-calibration-lab/`.
+- Day 51 — branch-sweeper: Find the Git Branches Safe to Delete (Day C:
+  community / open-source): stdlib-only CLI that sorts local git
+  branches into safe-to-delete (fully merged into base), stale-review
+  (unmerged, untouched past --days, never auto-deleted), active, and
+  protected (main/develop/release/*/current). Read-only by default;
+  deletion needs --delete-merged --yes and still uses git's safe
+  `branch -d`. On a synthetic demo repo with backdated commits: 4
+  branches split 1/1/1/1, --check exits 1, delete removes exactly the
+  merged branch. 20/20 tests passing. See `day-51-branch-sweeper/`.
 
 ## Skill projects (10 Nov 2026)
 
