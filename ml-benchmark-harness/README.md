@@ -104,5 +104,5 @@ that logistic regression won on almost everything: F1 0.989, ROC-AUC
 complex model bought nothing on this data. I also slice the best
 model's errors by feature quartile; both errors sat in one quartile,
 which is the kind of thing an average hides. Limits: one easy
-dataset, no tuning, single test split, so I treat small differences
+dataset, only logistic C tuned, single test split, so I treat small differences
 as noise and lean on the CV numbers."
