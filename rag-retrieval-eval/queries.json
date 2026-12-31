@@ -1,0 +1,188 @@
+{
+  "queries": [
+    {
+      "query": "how do I hold out data to measure a model honestly",
+      "relevant": [
+        "train-test-split"
+      ]
+    },
+    {
+      "query": "rotating folds to estimate how stable a score is",
+      "relevant": [
+        "cross-validation"
+      ]
+    },
+    {
+      "query": "making predicted probabilities match real frequencies",
+      "relevant": [
+        "calibration"
+      ]
+    },
+    {
+      "query": "ranking quality across all thresholds",
+      "relevant": [
+        "roc-auc"
+      ]
+    },
+    {
+      "query": "share of predicted positives that are correct",
+      "relevant": [
+        "precision-recall"
+      ]
+    },
+    {
+      "query": "measuring inference time per sample with warm up",
+      "relevant": [
+        "latency-profiling"
+      ]
+    },
+    {
+      "query": "wrapping a trained model in an API with rollback",
+      "relevant": [
+        "model-serving"
+      ]
+    },
+    {
+      "query": "standardising numeric features using training statistics",
+      "relevant": [
+        "feature-scaling"
+      ]
+    },
+    {
+      "query": "rare class missed while accuracy stays high",
+      "relevant": [
+        "class-imbalance"
+      ]
+    },
+    {
+      "query": "information from the future sneaking into training",
+      "relevant": [
+        "data-leakage"
+      ]
+    },
+    {
+      "query": "splitting documents into passages with overlap",
+      "relevant": [
+        "rag-chunking"
+      ]
+    },
+    {
+      "query": "dense vectors where similar meaning is close together",
+      "relevant": [
+        "embeddings"
+      ]
+    },
+    {
+      "query": "lexical ranking with term frequency saturation",
+      "relevant": [
+        "bm25"
+      ]
+    },
+    {
+      "query": "weighting terms by rarity across the corpus",
+      "relevant": [
+        "tfidf"
+      ]
+    },
+    {
+      "query": "approximate nearest neighbour search over embeddings at scale",
+      "relevant": [
+        "vector-database"
+      ]
+    },
+    {
+      "query": "scoring prompt outputs against a rubric on a golden set",
+      "relevant": [
+        "prompt-evaluation"
+      ]
+    },
+    {
+      "query": "filtering injection attacks and leaked secrets",
+      "relevant": [
+        "guardrails"
+      ]
+    },
+    {
+      "query": "input distribution changing after deployment",
+      "relevant": [
+        "drift"
+      ]
+    },
+    {
+      "query": "randomised traffic slices comparing two model versions",
+      "relevant": [
+        "ab-testing"
+      ]
+    },
+    {
+      "query": "batch size limited by accelerator memory and mixed precision",
+      "relevant": [
+        "gpu-memory"
+      ]
+    },
+    {
+      "query": "shrinking a model with eight bit weights",
+      "relevant": [
+        "quantization"
+      ]
+    },
+    {
+      "query": "scoring millions of records offline for throughput",
+      "relevant": [
+        "batch-inference"
+      ]
+    },
+    {
+      "query": "recording parameters metrics and artefacts for every run",
+      "relevant": [
+        "experiment-tracking"
+      ]
+    },
+    {
+      "query": "rerunning a pipeline and getting the identical result",
+      "relevant": [
+        "reproducibility"
+      ]
+    },
+    {
+      "query": "why does my offline score collapse in production",
+      "relevant": [
+        "data-leakage",
+        "drift"
+      ]
+    },
+    {
+      "query": "which metric for a rare positive class",
+      "relevant": [
+        "precision-recall",
+        "class-imbalance"
+      ]
+    },
+    {
+      "query": "keyword search baseline without embeddings",
+      "relevant": [
+        "bm25",
+        "tfidf"
+      ]
+    },
+    {
+      "query": "how big should passages be for retrieval",
+      "relevant": [
+        "rag-chunking"
+      ]
+    },
+    {
+      "query": "confidence scores that lie about certainty",
+      "relevant": [
+        "calibration"
+      ]
+    },
+    {
+      "query": "serving predictions fast enough for users",
+      "relevant": [
+        "latency-profiling",
+        "model-serving"
+      ]
+    }
+  ]
+}

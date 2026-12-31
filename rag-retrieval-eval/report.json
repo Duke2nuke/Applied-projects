@@ -1,0 +1,63 @@
+{
+  "corpus_size": 24,
+  "query_count": 30,
+  "results": {
+    "tfidf-doc": {
+      "recall@1": 0.8667,
+      "recall@3": 0.9,
+      "recall@5": 0.9333,
+      "mrr": 0.9583,
+      "latency_ms_per_query_mean": 1.432
+    },
+    "bm25-doc": {
+      "recall@1": 0.85,
+      "recall@3": 0.9333,
+      "recall@5": 0.9333,
+      "mrr": 0.9444,
+      "latency_ms_per_query_mean": 0.069
+    },
+    "hybrid-doc": {
+      "recall@1": 0.8667,
+      "recall@3": 0.9,
+      "recall@5": 0.9333,
+      "mrr": 0.9583,
+      "latency_ms_per_query_mean": 1.062
+    },
+    "tfidf-chunk": {
+      "recall@1": 0.8667,
+      "recall@3": 0.9,
+      "recall@5": 0.9333,
+      "mrr": 0.9583,
+      "latency_ms_per_query_mean": 2.635
+    },
+    "bm25-chunk": {
+      "recall@1": 0.85,
+      "recall@3": 0.9333,
+      "recall@5": 0.9333,
+      "mrr": 0.9444,
+      "latency_ms_per_query_mean": 0.081
+    },
+    "lsa-doc": {
+      "recall@1": 0.8833,
+      "recall@3": 0.9167,
+      "recall@5": 0.9333,
+      "mrr": 0.9548,
+      "latency_ms_per_query_mean": 0.716
+    }
+  },
+  "best_config_by_mrr": "tfidf-doc",
+  "failures_best_config": [
+    {
+      "query": "rotating folds to estimate how stable a score is",
+      "relevant": [
+        "cross-validation"
+      ],
+      "first_relevant_rank": 4,
+      "top3": [
+        "tfidf",
+        "precision-recall",
+        "data-leakage"
+      ]
+    }
+  ]
+}

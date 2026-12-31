@@ -537,3 +537,21 @@ with a measured result, and each README states its limits honestly.
   plaintext passwords) plus a scanner that finds 3 flaws before patching
   and 0 after, and a patched version; 4/4 lab tests passing.
   See `vuln-lab/.
+
+## JD-matched projects (31 Dec 2026)
+
+Built under the strict rule: two projects matched to the Weekday AI
+ML Engineer job description (model evaluation, training/inference,
+retrieval/RAG, Python) before future applications in this domain.
+
+- ML Benchmark Harness (ML evaluation, Python): four model families
+  on the real sklearn breast-cancer dataset with pipeline-safe
+  scaling, 5-fold CV, calibration (Brier/ECE), latency, model size
+  and failure slices. Logistic regression wins: test F1 0.9889,
+  ROC-AUC 0.9977, 2.0 KB vs random forest 1307 KB. 7/7 tests pass.
+  See `ml-benchmark-harness/`.
+- RAG Retrieval Evaluation (retrieval/RAG, Python): TF-IDF vs BM25
+  from scratch vs hybrid RRF vs chunked variants vs LSA on a
+  24-document corpus with 30 golden queries. TF-IDF/hybrid MRR
+  0.9583, LSA best recall@1 0.8833, BM25 best recall@3 0.9333 and
+  fastest. 7/7 tests pass. See `rag-retrieval-eval/`.

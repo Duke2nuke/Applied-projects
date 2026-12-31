@@ -1,0 +1,124 @@
+{
+  "documents": [
+    {
+      "id": "train-test-split",
+      "title": "Train test split",
+      "text": "A train test split holds out part of the data so model quality is measured on examples the model never trained on. Stratified splitting keeps the class balance similar in both parts. A fixed random seed makes the split reproducible across runs."
+    },
+    {
+      "id": "cross-validation",
+      "title": "Cross validation",
+      "text": "Cross validation rotates which fold is held out, training and scoring the model several times. The mean score estimates generalisation and the standard deviation shows stability. It uses small datasets more efficiently than a single split."
+    },
+    {
+      "id": "calibration",
+      "title": "Probability calibration",
+      "text": "Calibration checks whether predicted probabilities match real frequencies, so events predicted at seventy percent happen about seventy percent of the time. Expected calibration error bins predictions and compares confidence with accuracy. Platt scaling and temperature scaling can repair miscalibrated outputs."
+    },
+    {
+      "id": "roc-auc",
+      "title": "ROC AUC",
+      "text": "ROC AUC measures ranking quality across every classification threshold. It equals the probability that a random positive example scores higher than a random negative example. It can look optimistic when the positive class is rare."
+    },
+    {
+      "id": "precision-recall",
+      "title": "Precision and recall",
+      "text": "Precision is the share of predicted positives that are truly positive. Recall is the share of true positives the model finds. The F1 score balances the two, and precision recall curves suit imbalanced problems."
+    },
+    {
+      "id": "latency-profiling",
+      "title": "Latency profiling",
+      "text": "Latency profiling measures how long inference takes per request or per sample, usually as median and tail percentiles. Warm up runs are excluded so caches and lazy loading do not distort timing. Batch size changes both throughput and per sample latency."
+    },
+    {
+      "id": "model-serving",
+      "title": "Model serving",
+      "text": "Model serving wraps a trained model in an API that accepts inputs and returns predictions. Serving needs input validation, versioning, health checks and rollback. The same preprocessing used in training must run at serving time."
+    },
+    {
+      "id": "feature-scaling",
+      "title": "Feature scaling",
+      "text": "Feature scaling puts numeric features on comparable ranges using statistics fitted on training data only. Standardisation subtracts the mean and divides by the standard deviation. Distance based and gradient based models are sensitive to unscaled features."
+    },
+    {
+      "id": "class-imbalance",
+      "title": "Class imbalance",
+      "text": "Class imbalance means one class is much rarer than the other, so accuracy can be high while the rare class is missed entirely. Remedies include class weights, resampling, threshold tuning and metrics like PR AUC. Always inspect the confusion matrix."
+    },
+    {
+      "id": "data-leakage",
+      "title": "Data leakage",
+      "text": "Data leakage happens when information from the target or the future sneaks into training features. Fitting a scaler on the full dataset before splitting is a common leak. Leaked models score brilliantly offline and fail in production."
+    },
+    {
+      "id": "rag-chunking",
+      "title": "RAG chunking",
+      "text": "Chunking splits documents into passages small enough to embed and retrieve precisely. Overlap between neighbouring chunks prevents answers being cut in half at boundaries. Chunk size trades retrieval precision against context completeness."
+    },
+    {
+      "id": "embeddings",
+      "title": "Embeddings",
+      "text": "Embeddings map text into dense vectors where semantic similarity becomes geometric closeness. Retrieval compares a query vector with document vectors using cosine similarity. Embedding models must match the language and domain of the corpus."
+    },
+    {
+      "id": "bm25",
+      "title": "BM25 ranking",
+      "text": "BM25 is a lexical ranking function based on term frequency saturation and document length normalisation. Rare query terms carry more weight through inverse document frequency. It remains a strong baseline for keyword search."
+    },
+    {
+      "id": "tfidf",
+      "title": "TF IDF",
+      "text": "TF IDF weights a term by how often it appears in a document and how rare it is across the corpus. Cosine similarity between TF IDF vectors gives a simple retrieval score. It cannot match synonyms that share no words."
+    },
+    {
+      "id": "vector-database",
+      "title": "Vector databases",
+      "text": "Vector databases index embeddings for approximate nearest neighbour search at scale. Indexes trade a little recall for large speed gains over brute force. Metadata filters restrict search to a tenant, date range or document type."
+    },
+    {
+      "id": "prompt-evaluation",
+      "title": "Prompt evaluation",
+      "text": "Prompt evaluation runs a fixed set of test cases against a prompt and scores outputs against a rubric. Golden sets catch regressions when prompts or models change. Human review calibrates automated judges."
+    },
+    {
+      "id": "guardrails",
+      "title": "LLM guardrails",
+      "text": "Guardrails filter model inputs and outputs for injection attacks, leaked secrets and policy violations. Layered checks combine pattern matching, classifiers and tool authorisation. False positive rate on benign traffic must be measured too."
+    },
+    {
+      "id": "drift",
+      "title": "Data drift",
+      "text": "Data drift is a change in the distribution of inputs or relationships after deployment. Monitoring feature statistics and prediction distributions detects drift early. Retraining on fresh labelled data is the usual response."
+    },
+    {
+      "id": "ab-testing",
+      "title": "A B testing models",
+      "text": "A B testing serves two model versions to randomised traffic slices and compares a primary metric. Sample size and duration must be planned before looking at results. Guardrail metrics watch latency, errors and revenue while the test runs."
+    },
+    {
+      "id": "gpu-memory",
+      "title": "GPU memory",
+      "text": "GPU memory limits batch size, sequence length and model size during training and inference. Mixed precision stores weights in fewer bytes and speeds up matrix multiplication. Gradient checkpointing trades extra compute for lower memory use."
+    },
+    {
+      "id": "quantization",
+      "title": "Quantization",
+      "text": "Quantization stores model weights in lower precision, such as eight bit integers instead of thirty two bit floats. The model becomes smaller and often faster, with a small accuracy cost. Calibration data helps choose quantisation ranges."
+    },
+    {
+      "id": "batch-inference",
+      "title": "Batch inference",
+      "text": "Batch inference scores large sets of records offline, maximising throughput instead of minimising single request latency. Jobs are scheduled, checkpointed and written back to storage. It suits recommendations, scoring and report generation."
+    },
+    {
+      "id": "experiment-tracking",
+      "title": "Experiment tracking",
+      "text": "Experiment tracking records parameters, metrics, code versions and artefacts for every training run. It makes results comparable and reproducible months later. Logging the dataset version matters as much as logging hyperparameters."
+    },
+    {
+      "id": "reproducibility",
+      "title": "Reproducibility",
+      "text": "Reproducibility means another engineer can rerun the pipeline and get the same result. Fixed seeds, pinned dependencies and versioned data are the basics. Deterministic algorithms remove run to run variation where possible."
+    }
+  ]
+}
